@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+addopts = "-ra"
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
+exclude = "(migrations|node_modules|frontend)/"
+
+[tool.django-stubs]
+django_settings_module = "config.settings"

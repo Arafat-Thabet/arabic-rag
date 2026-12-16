@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+/Include/
+/Lib/
+/Scripts/
+/pyvenv.cfg
+
+# Environment / secrets
+.env
+.env.local
+*.pem
+
+# Node / frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Nested agent cache
+arabic-rag/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
